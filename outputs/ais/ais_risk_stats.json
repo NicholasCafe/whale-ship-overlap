@@ -1,0 +1,265 @@
+{
+ "ais_rows_loaded": 476069,
+ "ais_rows_clean": 475036,
+ "ais_positions_removed_impossible_jumps": 743,
+ "ais_vessels": 945,
+ "ais_vessels_by_class": {
+  "cargo": 557,
+  "fishing": 69,
+  "other": 99,
+  "passenger": 58,
+  "tanker": 117,
+  "tug_tow": 45
+ },
+ "ais_positions_by_class": {
+  "passenger": 183045,
+  "cargo": 144632,
+  "other": 74415,
+  "tug_tow": 30551,
+  "fishing": 25481,
+  "tanker": 16912
+ },
+ "ais_trips": 6926,
+ "ais_segments": 460921,
+ "whale_points_used": 2620,
+ "whales_used": 63,
+ "ship_transits": {
+  "all_max_cell": 1589,
+  "large_max_cell": 699,
+  "all_total_vessel_trips": 6926,
+  "share_of_all_transit_cells_inside_TSS": 0.502,
+  "share_of_large_transit_cells_inside_TSS": 0.813
+ },
+ "whale_use_inside_TSS_share": 0.11,
+ "TSS_area_share_of_box_cells": 0.078,
+ "risk_inside_TSS_share_all": 0.669,
+ "risk_inside_TSS_share_large": 0.835,
+ "hotspots_all_vessels": {
+  "top10pct_cells": 344,
+  "top10pct_share_of_total_risk": 0.829,
+  "components": [
+   {
+    "cells": 313,
+    "share_of_total_risk": 0.81,
+    "peak_lat": 34.228,
+    "peak_lon": -120.096,
+    "lat_range": [
+     33.92,
+     34.4
+    ],
+    "lon_range": [
+     -120.68,
+     -119.02
+    ],
+    "inside_TSS_share": 0.67
+   },
+   {
+    "cells": 21,
+    "share_of_total_risk": 0.014,
+    "peak_lat": 34.064,
+    "peak_lon": -119.86,
+    "lat_range": [
+     34.01,
+     34.1
+    ],
+    "lon_range": [
+     -120.06,
+     -119.75
+    ],
+    "inside_TSS_share": 0.0
+   },
+   {
+    "cells": 7,
+    "share_of_total_risk": 0.004,
+    "peak_lat": 34.352,
+    "peak_lon": -120.272,
+    "lat_range": [
+     34.35,
+     34.37
+    ],
+    "lon_range": [
+     -120.27,
+     -120.16
+    ],
+    "inside_TSS_share": 0.0
+   },
+   {
+    "cells": 2,
+    "share_of_total_risk": 0.001,
+    "peak_lat": 34.388,
+    "peak_lon": -119.904,
+    "lat_range": [
+     34.39,
+     34.39
+    ],
+    "lon_range": [
+     -119.9,
+     -119.88
+    ],
+    "inside_TSS_share": 0.0
+   },
+   {
+    "cells": 1,
+    "share_of_total_risk": 0.0,
+    "peak_lat": 34.244,
+    "peak_lon": -119.272,
+    "lat_range": [
+     34.24,
+     34.24
+    ],
+    "lon_range": [
+     -119.27,
+     -119.27
+    ],
+    "inside_TSS_share": 0.0
+   }
+  ]
+ },
+ "hotspots_cargo_tanker": {
+  "top10pct_cells": 344,
+  "top10pct_share_of_total_risk": 0.991,
+  "components": [
+   {
+    "cells": 344,
+    "share_of_total_risk": 0.991,
+    "peak_lat": 34.228,
+    "peak_lon": -120.096,
+    "lat_range": [
+     33.84,
+     34.4
+    ],
+    "lon_range": [
+     -120.68,
+     -119.02
+    ],
+    "inside_TSS_share": 0.71
+   }
+  ]
+ },
+ "spearman_whale_vs_ship_all": 0.354,
+ "spearman_whale_vs_ship_large": 0.235,
+ "sensitivity": {
+  "large_vs_all_rank_corr": 0.673,
+  "large_vs_all_top10_jaccard": 0.654,
+  "whale_kernel_5km_rank_corr": 0.986,
+  "whale_kernel_5km_top10_jaccard": 0.859,
+  "whale_kernel_20km_rank_corr": 0.983,
+  "whale_kernel_20km_top10_jaccard": 0.84,
+  "grid_1km_rank_corr": 0.944,
+  "grid_1km_top10_jaccard": 0.63,
+  "grid_5km_rank_corr": 0.919,
+  "grid_5km_top10_jaccard": 0.496
+ },
+ "speed_cargo_tanker": {
+  "inside_TSS": {
+   "km": 190377.0,
+   "share_km_at_or_below_10kn": 0.717,
+   "share_km_over_12kn": 0.116,
+   "median_sog_kn": 9.6
+  },
+  "outside_TSS": {
+   "km": 44563.0,
+   "share_km_at_or_below_10kn": 0.724,
+   "share_km_over_12kn": 0.128,
+   "median_sog_kn": 9.6
+  },
+  "all": {
+   "km": 234940.0,
+   "share_km_at_or_below_10kn": 0.718,
+   "share_km_over_12kn": 0.118,
+   "median_sog_kn": 9.6
+  }
+ },
+ "speed_passenger": {
+  "inside_TSS": {
+   "km": 19544.0,
+   "share_km_at_or_below_10kn": 0.299,
+   "share_km_over_12kn": 0.458,
+   "median_sog_kn": 11.6
+  },
+  "outside_TSS": {
+   "km": 176446.0,
+   "share_km_at_or_below_10kn": 0.254,
+   "share_km_over_12kn": 0.636,
+   "median_sog_kn": 12.6
+  },
+  "all": {
+   "km": 195989.0,
+   "share_km_at_or_below_10kn": 0.258,
+   "share_km_over_12kn": 0.618,
+   "median_sog_kn": 12.6
+  }
+ },
+ "speed_all_vessels": {
+  "inside_TSS": {
+   "km": 232290.0,
+   "share_km_at_or_below_10kn": 0.677,
+   "share_km_over_12kn": 0.157,
+   "median_sog_kn": 9.7
+  },
+  "outside_TSS": {
+   "km": 322640.0,
+   "share_km_at_or_below_10kn": 0.392,
+   "share_km_over_12kn": 0.497,
+   "median_sog_kn": 10.6
+  },
+  "all": {
+   "km": 554930.0,
+   "share_km_at_or_below_10kn": 0.511,
+   "share_km_over_12kn": 0.355,
+   "median_sog_kn": 9.8
+  }
+ },
+ "speed_cargo_tanker_by_month": {
+  "7": {
+   "km": 57899.0,
+   "share_km_at_or_below_10kn": 0.68,
+   "share_km_over_12kn": 0.128,
+   "median_sog_kn": 9.7
+  },
+  "8": {
+   "km": 62210.0,
+   "share_km_at_or_below_10kn": 0.741,
+   "share_km_over_12kn": 0.108,
+   "median_sog_kn": 9.6
+  },
+  "9": {
+   "km": 56200.0,
+   "share_km_at_or_below_10kn": 0.713,
+   "share_km_over_12kn": 0.123,
+   "median_sog_kn": 9.6
+  },
+  "10": {
+   "km": 58632.0,
+   "share_km_at_or_below_10kn": 0.736,
+   "share_km_over_12kn": 0.113,
+   "median_sog_kn": 9.6
+  }
+ },
+ "speed_cargo_tanker_inside_TSS_by_month": {
+  "7": {
+   "km": 46950.0,
+   "share_km_at_or_below_10kn": 0.676,
+   "share_km_over_12kn": 0.129,
+   "median_sog_kn": 9.7
+  },
+  "8": {
+   "km": 50233.0,
+   "share_km_at_or_below_10kn": 0.741,
+   "share_km_over_12kn": 0.105,
+   "median_sog_kn": 9.6
+  },
+  "9": {
+   "km": 45968.0,
+   "share_km_at_or_below_10kn": 0.715,
+   "share_km_over_12kn": 0.12,
+   "median_sog_kn": 9.6
+  },
+  "10": {
+   "km": 47226.0,
+   "share_km_at_or_below_10kn": 0.733,
+   "share_km_over_12kn": 0.11,
+   "median_sog_kn": 9.7
+  }
+ }
+}

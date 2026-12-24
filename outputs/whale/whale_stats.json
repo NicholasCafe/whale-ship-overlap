@@ -1,0 +1,143 @@
+{
+ "raw_rows": 16249,
+ "whales_raw": 143,
+ "after_drop_deploy_points": 16106,
+ "after_drop_flagged_outliers": 15635,
+ "after_lc_filter_A_to_3": 9780,
+ "after_speed_filter": 9259,
+ "whales_after_cleaning": 129,
+ "regular_points": 23961,
+ "regular_segments": 500,
+ "observed_steps": 6295,
+ "step_dt_h_quantiles": {
+  "0.1": 9.8,
+  "0.5": 16.3,
+  "0.9": 47.5
+ },
+ "cluster_ARS": {
+  "steps": 5106,
+  "share": 0.811,
+  "speed_kmh_median": 1.21,
+  "speed_kmh_p10_p90": [
+   0.3,
+   4.0
+  ],
+  "turn_deg_median": 101.9,
+  "turn_deg_p10_p90": [
+   52.9,
+   156.6
+  ]
+ },
+ "cluster_transit": {
+  "steps": 1155,
+  "share": 0.183,
+  "speed_kmh_median": 3.47,
+  "speed_kmh_p10_p90": [
+   1.27,
+   6.27
+  ],
+  "turn_deg_median": 23.1,
+  "turn_deg_p10_p90": [
+   6.7,
+   46.5
+  ]
+ },
+ "rule_ars_share_all_steps": 0.356,
+ "state_counts_all": {
+  "ARS": 18899,
+  "transit": 4737,
+  "NA": 325
+ },
+ "box_points": 2593,
+ "box_whales": 59,
+ "box_state_counts": {
+  "ARS": 2448,
+  "transit": 145
+ },
+ "box_ars_share": 0.944,
+ "box_ars_share_rule": 0.552,
+ "box_ars_share_by_month": {
+  "7": 0.93,
+  "8": 0.93,
+  "9": 0.97,
+  "10": 0.95,
+  "11": 0.74
+ },
+ "box_points_by_month": {
+  "7": 214,
+  "8": 741,
+  "9": 978,
+  "10": 610,
+  "11": 50
+ },
+ "box_hours_per_whale_median": 192.0,
+ "box_share_top_whale_points": 0.084,
+ "grid": {
+  "ncols": 80,
+  "nrows": 46,
+  "cell_m": 2000.0,
+  "cells_inside_box": 3432
+ },
+ "sensitivity_spearman": {
+  "all_bw5km_vs_10km": 0.98,
+  "all_bw20km_vs_10km": 0.943,
+  "all_whale_weighted_vs_time_weighted": 0.975,
+  "ars_bw5km_vs_10km": 0.981,
+  "ars_bw20km_vs_10km": 0.942,
+  "ars_whale_weighted_vs_time_weighted": 0.981,
+  "ars_vs_all_surface": 0.999,
+  "ars_rule_vs_all_surface": 0.996,
+  "top10pct_overlap_jaccard_all_vs_ars": 0.977,
+  "top10pct_overlap_jaccard_all_vs_ars_rule": 0.906
+ },
+ "hotspots_top10pct": {
+  "all": {
+   "cells": 344,
+   "share_of_use_in_top10pct_cells": 0.405,
+   "lat_range": [
+    33.992,
+    34.264
+   ],
+   "lon_range": [
+    -120.684,
+    -120.012
+   ],
+   "peak_cell_latlon": [
+    34.136,
+    -120.532
+   ]
+  },
+  "ars": {
+   "cells": 344,
+   "share_of_use_in_top10pct_cells": 0.414,
+   "lat_range": [
+    33.992,
+    34.28
+   ],
+   "lon_range": [
+    -120.684,
+    -120.012
+   ],
+   "peak_cell_latlon": [
+    34.116,
+    -120.552
+   ]
+  },
+  "ars_rule": {
+   "cells": 344,
+   "share_of_use_in_top10pct_cells": 0.441,
+   "lat_range": [
+    33.972,
+    34.264
+   ],
+   "lon_range": [
+    -120.684,
+    -120.032
+   ],
+   "peak_cell_latlon": [
+    34.116,
+    -120.552
+   ]
+  }
+ }
+}

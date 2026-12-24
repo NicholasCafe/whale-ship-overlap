@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+# large raw inputs live outside the repo (see data/README.md)
+data/*.csv
+data/*.csv.gz
+data/*.zip
